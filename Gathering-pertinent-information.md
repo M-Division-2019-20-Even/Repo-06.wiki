@@ -1,4 +1,4 @@
-
+* 
 The idea of using technology for entertainment purposes
 is a hit research area in the fields of Robotics. The concept
 of using the robots for recreational purposes, besides
@@ -59,8 +59,8 @@ The rotational motor is restricted to 180 degree with a bumper system. An encode
 [3]  R. Lafore, Turbo C Programming for the PC, Revised edition published by prentice hall, ISBN-13:9780672226601, 1988. [4]  H. Roh, J. Kim, “Manipulator modelling from DH Parameters,” In proc. of 30th Annual Conference of the IEEE Industrial Electronics Society, Busan Korea 2004.
 [5]  M. U. khan, N. Iqbal, “Control of robot arm PA-10 using camera vision,” In Proc. of International Bhurban Conference on Applied Sciences & Technology, pages 97-103, Bhurban Pakistan 2007.
 [6]  E. M. Schwartz, R. Manseur, “Non-commensurate manipulator jocabian,” In Proc. of the IASTED International Conference, Salzburg, Austria 2003.
-[7]  K. Altaf, A. Akhtar, S. Rahman and J. Iqbal, “Design, implementation and real-time digital control of a cart-mounted inverted pendulum using Atmel AVR Microcontroller,” In Proc. of the 6th WSEAS International Conf. on Signal Processing, Robotics and Automation, Greece 2007.
-[8]  S. Kucuk and Z. Bingul, “The Inverse Kinematics Solutions of Industrial Robot Manipulators,” In Proc. Of the IEEE International Conference on Mechatronics, pages 274-279, Turkey 2004. 
+[7]K. Altaf, A. Akhtar, S. Rahman and J. Iqbal, “Design, implementation and real-time digital control of a cart-mounted inverted pendulum using Atmel AVR Microcontroller,” In Proc. of the 6th WSEAS International Conf. on Signal Processing, Robotics and Automation, Greece 2007.
+[8]S. Kucuk and Z. Bingul, “The Inverse Kinematics Solutions of Industrial Robot Manipulators,” In Proc. Of the IEEE International Conference on Mechatronics, pages 274-279, Turkey 2004. 
 [9]  K. Kim, “Algorithms and evaluation for object detection and tracking in computer visiong,” Phd thesis, University of Mariland, USA, 2005. 
 [10]  S. Ekvall, D. Kragic, “Receptive Field Co-occurrence Histograms for Object Detection,” In proc. IEEE/RSJ International Conference on Intelligent Robots and Systems, pages 84-89, 2005. 
 [11]   “AT Mega16 data sheet,” AVR microcontroller 2009, California, USA. 
