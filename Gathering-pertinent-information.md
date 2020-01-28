@@ -53,4 +53,16 @@ The mechanical structure is divided into two parts, base hardware and the striki
  
  
 The rotational motor is restricted to 180 degree with a bumper system. An encoder is also mounted on the rotational motor to acquire position feedback. The locking motor gives both the pushing and pulling force if supplied the alternative voltages. The locking of the striker is done with the help of hooking mechanism that operates when locking motor is given 12 V and on unlocking the clinched parts of hooking mechanism set the striking mechanism plunger free to move in the translational direction due to the preloaded spring force stored in it. This force is transferred to the striker that further strikes the target to pot it in the carom hole. The use of four rods and the railing path for the rotational assembly ensures its smooth motion. The use of ball bearing future lessens the load on the motors. 
+## REFERENCES
+[1]  J. J. Craig, Introduction to Robotics, Mechanics and Control, 2nd Edition published by Wesley, ISBN-13: 9780201095289, 1999.
+[2]  C. Crane, J. Duffy Kinematic Analysis of Robot Manipulators, 1st Edition published by Cambridge University Press, ISBN-13: 9780521047937, 1998.
+[3]  R. Lafore, Turbo C Programming for the PC, Revised edition published by prentice hall, ISBN-13:9780672226601, 1988. [4]  H. Roh, J. Kim, “Manipulator modelling from DH Parameters,” In proc. of 30th Annual Conference of the IEEE Industrial Electronics Society, Busan Korea 2004.
+[5]  M. U. khan, N. Iqbal, “Control of robot arm PA-10 using camera vision,” In Proc. of International Bhurban Conference on Applied Sciences & Technology, pages 97-103, Bhurban Pakistan 2007.
+[6]  E. M. Schwartz, R. Manseur, “Non-commensurate manipulator jocabian,” In Proc. of the IASTED International Conference, Salzburg, Austria 2003.
+[7]  K. Altaf, A. Akhtar, S. Rahman and J. Iqbal, “Design, implementation and real-time digital control of a cart-mounted inverted pendulum using Atmel AVR Microcontroller,” In Proc. of the 6th WSEAS International Conf. on Signal Processing, Robotics and Automation, Greece 2007.
+[8]  S. Kucuk and Z. Bingul, “The Inverse Kinematics Solutions of Industrial Robot Manipulators,” In Proc. Of the IEEE International Conference on Mechatronics, pages 274-279, Turkey 2004. 
+[9]  K. Kim, “Algorithms and evaluation for object detection and tracking in computer visiong,” Phd thesis, University of Mariland, USA, 2005. 
+[10]  S. Ekvall, D. Kragic, “Receptive Field Co-occurrence Histograms for Object Detection,” In proc. IEEE/RSJ International Conference on Intelligent Robots and Systems, pages 84-89, 2005. 
+[11]   “AT Mega16 data sheet,” AVR microcontroller 2009, California, USA. 
+[12]  ABU Robocon 2009, [Online]. Available: http://www.aburobocon 2009.com [13]  RoboCup 2009, [Online]. Available: http://www.robocup2009.org 
                          
