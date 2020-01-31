@@ -1,3 +1,6 @@
+## Function tree![https://user-images.githubusercontent.com/59868835/73513976-b47cd980-43a4-11ea-8044-00ff2d589b03.jpg]
+
+
 ### Morphological chart
 Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|-|
