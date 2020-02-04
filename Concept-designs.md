@@ -16,6 +16,9 @@ Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 ## Concept 1
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/20200204_133355%5B1%5D.jpg)
 
+## Concept 2
+![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/20200204_133402%5B1%5D.jpg)
+
 
 
 
