@@ -12,15 +12,15 @@ Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 4.|Striking|Trigger![](https://lh3.googleusercontent.com/proxy/859hzmwF8c29E2ab1PsD7iZ9jRpi7Kj8bdsCJarrvLz2gmB73_dbpR3aGnqDJXvSKEcQgRX0C-t1XEG2kVT6SLupyWZ14xhkJiAtEeRFRUhVkA)|DC motor![](https://www.mootio-components.com/imgprod/fotosprod/en/motor-001534-6-foto1.jpg)|Servo motor![](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)|Spring![](https://ae01.alicdn.com/kf/HTB1cAXpOVXXXXaPXVXXq6xXFXXX9/220175726/HTB1cAXpOVXXXXaPXVXXq6xXFXXX9.jpg)|
 
 
-
-## Concept 1
+## Concept 3
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200206_225341.jpg)
+
 
 ## Concept 2
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200206_225350.jpg)
 
-## Concept 3
+## Concept 4
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG20200206225545.jpg)
 
-## Concept 4
+## Concept 1
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200206_225402.jpg)
