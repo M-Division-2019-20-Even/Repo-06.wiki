@@ -16,7 +16,7 @@
 |-|-|-|-|-|-|
 |1.|Micro controller|Aurdino mega |AT2560|1||
 |2.|Stepper motor|Rotor and Stator|5V DC 32 step 1/16 gearing|1||
-|3.|DC motor||Operating Voltage 4.5V to 9V Size:27mmX20mmX15mm|3||
+|3.|DC motor||Operating Voltage 4.5V to 9V,10rpm Size:27mmX20mmX15mm|3||
 |4.|Strip|Acrylic sheet|Size:8mmX2.5mmX1mm|1|Cutting|
 |5.|Platform sheet|Acrylic sheet|Size:8inchX3inch|1|Cutting|
 |6.|Circular platform|Acrylic sheet||1|Cutting and bending|
