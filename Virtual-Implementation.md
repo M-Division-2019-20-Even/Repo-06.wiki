@@ -1,4 +1,4 @@
-## Subsystem
+## Subsystem division
 | Sl.no | 3D | Circuit | Flowchart | Bill |
 |-|-|-|-|-|
 | 1.Linear movement | Yes | Yes | Yes | Yes |
