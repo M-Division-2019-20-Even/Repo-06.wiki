@@ -6,7 +6,7 @@
 | 3. Striking | Yes | Yes | Yes | Yes |
 
 ## Circuit diagram
-![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/Screenshot_2020-02-20-11-23-51-57.png)
+![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/Screenshot_2020-03-04-19-27-21-94.jpg)
 
 ## Flowchart
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200219_223028.jpg)
