@@ -26,4 +26,8 @@
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0052.jpg)
 
+### Circuit
+
+![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200416-WA0007.jpg)
+
 https://github.com/M-Division-2019-20-Even/Repo-06/tree/master/S.Carrom_bot
