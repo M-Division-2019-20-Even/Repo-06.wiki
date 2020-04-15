@@ -9,7 +9,7 @@
 |Sl.no|Part name|Material with which the part is made up of|Specifications of the part|Quantity required|Fabrication if needed|
 |-|-|-|-|-|-|
 |1.|Micro controller|Aurdino mega |AT2560|1||
-|2.|DC motor||Operating Voltage 4.5V to 9V, Size:27mmX20mmX15mm|2||
+|2.|DC motor||Operating Voltage 4.5V to 9V, Size:27mmX20mmX15mm|3||
 |3.|Strip|Acrylic sheet|Size:6cmX2cmX0.4cm|1|Cutting|
 |4.|Platform sheet|Acrylic sheet|Size:70cmX70cm|1|Cutting|
 |5.|Rack n Pinion|
