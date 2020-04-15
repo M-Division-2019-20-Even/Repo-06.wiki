@@ -18,8 +18,8 @@
 
 |SL.no|Subsystems|3d|Circuits|Flowchart|
 |-|-|-|-|-|
-|1.|Linear movement|
-|2.|Angular movement|
+|1.|Linear movement||![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)||
+|2.|Angular movement||![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)||
 |3.|Striking|
 
 
