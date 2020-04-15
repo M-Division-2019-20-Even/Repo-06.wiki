@@ -20,7 +20,7 @@
 |-|-|-|-|-|
 |1.|Linear movement||![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)||
 |2.|Angular movement||![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)||
-|3.|Striking|
+|3.|Striking||![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)||
 
 
 https://github.com/M-Division-2019-20-Even/Repo-06/tree/master/S.Carrom_bot
