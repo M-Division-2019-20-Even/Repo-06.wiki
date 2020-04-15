@@ -28,9 +28,12 @@
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200416-WA0007.jpg)
 # Motor and battery sizing
-|SL.no|Motor used|No's|RPM|Purpose of use|
-|-|-|-|-|-|
-|1.|DC motor||||
 
+
+| Sl.no|  Motor used | No's |  RPM| PURPOSE OF USE |
+|-     | -    | - | - | -|
+|1| DC Motor|1||For linear movement|
+|2|DC Motor |1||For Angular movement |
+|3|DC Motor|1||To strike the coin|
 
 https://github.com/M-Division-2019-20-Even/Repo-06/tree/master/S.Carrom_bot
