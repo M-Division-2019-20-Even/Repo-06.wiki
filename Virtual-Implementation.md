@@ -5,9 +5,6 @@
 | 2. Vertical movement | Yes | Yes | Yes | Yes | 
 | 3. Striking | Yes | Yes | Yes | Yes |
 
-## Circuit diagram
-![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/sampada1.png)
-
 ## Bill of materials
 |Sl.no|Part name|Material with which the part is made up of|Specifications of the part|Quantity required|Fabrication if needed|
 |-|-|-|-|-|-|
