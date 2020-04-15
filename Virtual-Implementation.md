@@ -16,5 +16,11 @@
 |6.|Circular platform|Acrylic sheet||1|Cutting and bending|
 |7.|Rack n Pinion|
 
+|SL.no|Subsystems|3d|Circuits|Flowchart|
+|-|-|-|-|-|
+|1.|Linear movement|
+|2.|Angular movement|
+|3.|Striking|
+
 
 https://github.com/M-Division-2019-20-Even/Repo-06/tree/master/S.Carrom_bot
