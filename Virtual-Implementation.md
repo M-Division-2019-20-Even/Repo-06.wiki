@@ -18,7 +18,7 @@
 |-|-|-|-|-|
 |1.|Linear movement|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130517.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130503.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130535.jpg)|
 |2.|Angular movement|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130421.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130503.jpg)||
-|3.|Striking||![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130503.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130401.jpg)|
+|3.|Striking|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130432.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130503.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130401.jpg)|
 
 ### Assembly of 3d subsystems
 
