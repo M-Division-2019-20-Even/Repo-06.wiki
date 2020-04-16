@@ -6,3 +6,18 @@
 |2.|Angular movement|DC motor enables vertical movement of arm and another motor helps angular movement|
 |3.|Striking|Strip attached to the DC motor strikes when DC motor rotates arm rotation|
 
+# Subsystems
+1.Linear movement
+
+
+2.Angular movement
+
+
+3.Striking
+
+## Interface performance specifications
+
+
+
+
+
