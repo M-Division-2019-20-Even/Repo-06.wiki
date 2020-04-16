@@ -41,6 +41,6 @@
 |2|DC Motor |1|3.5|For Angular movement |
 |3|DC Motor|1|60|To strike the coin|
 
-#LINK FOR 3D MODEL(all the individual parts)
+### LINK FOR 3D MODEL(all the individual parts)
 
 https://github.com/M-Division-2019-20-Even/Repo-06/tree/master/S.Carrom_bot
