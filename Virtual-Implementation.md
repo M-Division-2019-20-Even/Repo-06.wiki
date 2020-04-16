@@ -21,7 +21,7 @@
 |3.|Striking|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130432.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130503.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130401.jpg)|
 
 ### Assembly of 3d subsystems
-
+![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/WhatsApp%20Image%202020-04-16%20at%209.43.50%20PM.jpeg)
 
 
 ### Circuit
