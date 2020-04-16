@@ -17,7 +17,7 @@
 |SL.no|Subsystems|3d|Circuits|Flowchart|
 |-|-|-|-|-|
 |1.|Linear movement|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0057.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/Screenshot_2020-04-16-00-55-51-77_c37d74246d9c81aa0bb824b57eaf7062.jpg)|
-|2.|Angular movement|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0064.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/Screenshot_2020-04-16-00-55-51-77_c37d74246d9c81aa0bb824b57eaf7062.jpg)|
+|2.|Angular movement|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0064.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)||
 |3.|Striking|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0060.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG-20200415-WA0048.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/Screenshot_2020-04-16-00-55-17-48_c37d74246d9c81aa0bb824b57eaf7062.jpg)|
 
 ### Assembly of 3d subsystems
