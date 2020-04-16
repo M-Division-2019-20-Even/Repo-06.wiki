@@ -17,6 +17,11 @@
 
 ## Interface performance specifications
 
+|Linear movement|Angular movement|Striking|
+|-|-|-|
+|Material interaction|Robotic arm is attached to the pinion|----|
+|Data interaction|---|---|
+|Spatial interaction|||
 
 
 
