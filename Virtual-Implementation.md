@@ -16,9 +16,9 @@
 
 |SL.no|Subsystems|3d|Circuits|Flowchart|
 |-|-|-|-|-|
-|1.|Linear movement||||
-|2.|Angular movement|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130421.jpg)|||
-|3.|Striking||||
+|1.|Linear movement||![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130503.jpg)||
+|2.|Angular movement|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130421.jpg)|![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130503.jpg)||
+|3.|Striking||![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200416_130503.jpg)||
 
 ### Assembly of 3d subsystems
 
