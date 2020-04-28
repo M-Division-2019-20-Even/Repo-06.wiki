@@ -26,7 +26,7 @@
 
 ### Circuit
 
-![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200428_114404.jpg)
+![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200428_152952.jpg)
 
 ### Flowchart 
 
