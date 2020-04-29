@@ -72,7 +72,9 @@ Carrom playing Robotic arm
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/maxresdefault.jpg)
 
 
-3.![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_125853.jpg)
+A vision guided intelligent cartesian robot playing a game of carrom. The robot can be programmed for a wide variety of intelligent tasks like chess playing robot, billiards playing robot, assembling robot,bin sorting,palletising etc.
+
+![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_125853.jpg)
 
 
  Carrom playing robot exhibited during Singapore Robotic games 2005
