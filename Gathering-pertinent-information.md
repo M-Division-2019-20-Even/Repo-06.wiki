@@ -61,6 +61,14 @@ The mechanical structure is divided into two parts, base hardware and the striki
 The rotational motor is restricted to 180 degree with a bumper system. An encoder is also mounted on the rotational motor to acquire position feedback. The locking motor gives both the pushing and pulling force if supplied the alternative voltages. The locking of the striker is done with the help of hooking mechanism that operates when locking motor is given 12 V and on unlocking the clinched parts of hooking mechanism set the striking mechanism plunger free to move in the translational direction due to the preloaded spring force stored in it. This force is transferred to the striker that further strikes the target to pot it in the carom hole. The use of four rods and the railing path for the rotational assembly ensures its smooth motion. The use of ball bearing future lessens the load on the motors. 
 
 ![](https://www.researchgate.net/profile/Muhammad_Zubair9/publication/235981068/figure/tbl1/AS:667806735532047@1536228941798/46.png)
+
+## Some of the carrom board robots
+1.![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_130123.jpg)
+
+
+
+
+
 ## REFERENCES
 [1]  J. J. Craig, Introduction to Robotics, Mechanics and Control, 2nd Edition published by Wesley, ISBN-13: 9780201095289, 1999.
 [2]  C. Crane, J. Duffy Kinematic Analysis of Robot Manipulators, 1st Edition published by Cambridge University Press, ISBN-13: 9780521047937, 1998.
