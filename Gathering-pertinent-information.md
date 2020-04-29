@@ -73,11 +73,11 @@ The rotational motor is restricted to 180 degree with a bumper system. An encode
 
 
 3. A vision guided intelligent cartesian robot playing a game of carrom. The robot can be programmed for a wide variety of intelligent tasks like chess playing robot, billiards playing robot, assembling robot,bin sorting,palletising etc.
-
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_125853.jpg)
 
 
 4. Carrom playing robot exhibited during Singapore Robotic games 2005
+
  ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/images.jpeg)
 
 ## YouTube links to the above mentioned robots.
@@ -101,4 +101,23 @@ The rotational motor is restricted to 180 degree with a bumper system. An encode
 [10]  S. Ekvall, D. Kragic, “Receptive Field Co-occurrence Histograms for Object Detection,” In proc. IEEE/RSJ International Conference on Intelligent Robots and Systems, pages 84-89, 2005. 
 [11]   “AT Mega16 data sheet,” AVR microcontroller 2009, California, USA. 
 [12]  ABU Robocon 2009, [Online]. Available: http://www.aburobocon 2009.com [13]  RoboCup 2009, [Online]. Available: http://www.robocup2009.org 
+
+
+### Components
+we have observed that the following components are used in the above carrom robot .
+these components works in the following manner
+|sl no | components used | working |
+|-|-|-|
+|1|dc motor |it enables the movement of subsystems |
+|2|camera |it is used to identify the position of coins |
+|3|IR sensor |it is used to detect the position of hole in carrom board and to detect the coins|
+|4|arduino mega 2560|it is used to control the system through programming|
+|5|stepper motor|it enables the movement of subsystem according to angle |
+|6|acrylic and metal sheets|it forms the body of system|
+|7|nuts and bolts|these are used in construction of robot that is to connect parts|
+|8|clamps|it is used to hold the rods in carrom robot|
+|9|relay circuit|it helps in guiding the motors|
+|10|LEDs|it is used to indicate whether the robot is in ON or OFF|
+|11|steel rods|it enables the movement of system|
+
                          
