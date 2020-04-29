@@ -63,8 +63,7 @@ The rotational motor is restricted to 180 degree with a bumper system. An encode
 ![](https://www.researchgate.net/profile/Muhammad_Zubair9/publication/235981068/figure/tbl1/AS:667806735532047@1536228941798/46.png)
 
 ## Some of the carrom board robots
-1.
-In one of the institutes, they made this carrom playing bot in a TECHNICAL SUMMER PROJECT 16.It takes snapshots before every move through a webcam and detects the coin as black and white using image processing. Using an algorithm it decides all possible shots and selects the best one. 
+1. In one of the institutes, they made this carrom playing bot in a TECHNICAL SUMMER PROJECT 16.It takes snapshots before every move through a webcam and detects the coin as black and white using image processing. Using an algorithm it decides all possible shots and selects the best one. 
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_130123.jpg)
 2.![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/maxresdefault.jpg)
 3.![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_125853.jpg)
