@@ -30,7 +30,7 @@
 
 ### Flowchart 
 
-![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200428_151623.jpg)
+![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_123626.jpg)
 
 # Motor and battery sizing
 
