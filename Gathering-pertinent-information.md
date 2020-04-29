@@ -64,20 +64,20 @@ The rotational motor is restricted to 180 degree with a bumper system. An encode
 
 ## Some of the carrom board robots
 
- In one of the institutes, they made this carrom playing bot in a TECHNICAL SUMMER PROJECT 16.It takes snapshots before every move through a webcam and detects the coin as black and white using image processing. Using an algorithm it decides all possible shots and selects the best one. 
+1. In one of the institutes, they made this carrom playing bot in a TECHNICAL SUMMER PROJECT 16.It takes snapshots before every move through a webcam and detects the coin as black and white using image processing. Using an algorithm it decides all possible shots and selects the best one. 
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_130123.jpg)
 
-Carrom playing Robotic arm
+2. Carrom playing Robotic arm
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/maxresdefault.jpg)
 
 
-A vision guided intelligent cartesian robot playing a game of carrom. The robot can be programmed for a wide variety of intelligent tasks like chess playing robot, billiards playing robot, assembling robot,bin sorting,palletising etc.
+3. A vision guided intelligent cartesian robot playing a game of carrom. The robot can be programmed for a wide variety of intelligent tasks like chess playing robot, billiards playing robot, assembling robot,bin sorting,palletising etc.
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_125853.jpg)
 
 
- Carrom playing robot exhibited during Singapore Robotic games 2005
+4. Carrom playing robot exhibited during Singapore Robotic games 2005
  ![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/images.jpeg)
 
 ## YouTube links to the above mentioned robots.
