@@ -1,4 +1,4 @@
-# carrom robot
+# Carrom robot
 The idea of using technology for entertainment purposes
 is a hit research area in the fields of Robotics. The concept
 of using the robots for recreational purposes, besides
@@ -64,6 +64,7 @@ The rotational motor is restricted to 180 degree with a bumper system. An encode
 
 ## Some of the carrom board robots
 1.![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/IMG_20200429_130123.jpg)
+2.![](https://github.com/M-Division-2019-20-Even/Repo-06/blob/master/maxresdefault.jpg)
 
 
 
